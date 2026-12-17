@@ -1,1 +1,1 @@
-# win11
+# PowerShell skriptimine
